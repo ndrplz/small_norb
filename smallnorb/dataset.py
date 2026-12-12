@@ -303,7 +303,7 @@ class SmallNORBDataset:
 
                 # Read raw image data and restore shape as appropriate
                 image = struct.unpack('<' + height * width * 'B', f.read(height * width))
-                image = np.uint8(np.reshape(image, newshape=(height, width)))
+                image = np.uint8(np.reshape(image, (height, width)))
 
                 examples[i] = image
 
